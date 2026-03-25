@@ -15,7 +15,7 @@ def create_json_response(data, status_code=200):
 def index():
     return send_from_directory("static", "index.html")
 
-
+# メモ一覧の取得
 @app.route("/api/memos", methods=["GET"])
 
 def api_get_memos():
